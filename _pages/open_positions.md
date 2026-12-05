@@ -18,7 +18,10 @@ nav_order: 6
 
 #### PhD Applications
 
-Prospective PhD students should apply through the [DKFZ International PhD Program](https://www.dkfz.de/en/phd-program/https://www.dkfz.de/en/career/international-phd-program) or the [EMBL International PhD Program](https://www.embl.org/about/info/embl-international-phd-programme). Currently, we are also recruiting through the [Max Planck School of Biomedical AI](https://biomedicalai.maxplanckschools.org/4056/application-process) – select Oliver Stegle as the PI to apply to the DKFZ division the MAIGE group is a part of.
+Prospective PhD students should apply through the [DKFZ International PhD Program](https://www.dkfz.de/en/phd-program/https://www.dkfz.de/en/career/international-phd-program) or the [EMBL International PhD Program](https://www.embl.org/about/info/embl-international-phd-programme). Currently, we are also recruiting through the 
+<!-- [Max Planck School of Biomedical AI](https://biomedicalai.maxplanckschools.org/4056/application-process)  -->
+[Research Training Group <i>Generative AI in the Sciences</i>](https://rtg3270.uni-heidelberg.de/join/)
+– select Oliver Stegle as the PI to apply to the DKFZ division the MAIGE group is a part of.
 
 We are unable to consider unsolicited PhD applications sent directly to the lab.
 
